@@ -46,6 +46,8 @@ def create_app():
 
     # Import and register app routes
     from public.routes import register_routes
+import utils.transport
+import utils.session
     register_routes(app, db, bcrypt)
 
     # Return the fully configured Flask app

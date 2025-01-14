@@ -5,6 +5,8 @@ import os
 # Import the 'create_app' function from the 'public.app' module
 from public.app import create_app
 
+import utils.transport
+import utils.session
 # Call the 'create_app' function to initialize the application instance
 app = create_app()
 
